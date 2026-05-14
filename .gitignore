@@ -1,0 +1,64 @@
+# ── PRANA-G Data Curator — .gitignore ────────────────────────────────────────
+
+# Environment & secrets
+.env
+*.env
+
+# Python virtualenv
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Data files (large — do NOT commit to git)
+data/raw/*.parquet
+data/processed/*.parquet
+data/index/*.parquet
+data/index/*.duckdb
+data/index/chroma_db/
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Backup files
+*.bak
+*.bak.parquet
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Test artifacts
+.pytest_cache/
+.mypy_cache/
+htmlcov/
+.coverage
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Keep empty data folders tracked
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/index/.gitkeep
+!logs/.gitkeep

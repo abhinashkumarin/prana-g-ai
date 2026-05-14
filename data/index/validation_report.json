@@ -1,0 +1,219 @@
+{
+  "index_path": "D:\\kvontech\\prana_g_datacurator_v3\\prana_g\\data\\index\\universal_index_final.parquet",
+  "total_rows": 166084,
+  "all_pass": false,
+  "n_checks": 8,
+  "n_failed": 3,
+  "checks": {
+    "schema": {
+      "pass": false,
+      "missing_cols": [],
+      "null_or_empty": {
+        "key_prop_1": {
+          "null": 0,
+          "empty": 2156
+        },
+        "key_prop_2": {
+          "null": 0,
+          "empty": 30874
+        },
+        "key_prop_3": {
+          "null": 0,
+          "empty": 102523
+        }
+      }
+    },
+    "duplicates": {
+      "pass": true,
+      "duplicate_count": 0,
+      "examples": []
+    },
+    "domains": {
+      "pass": true,
+      "valid_domains": [
+        "biology",
+        "chemistry",
+        "environment",
+        "materials",
+        "physics"
+      ],
+      "invalid_domains": [],
+      "counts": {
+        "chemistry": 110035,
+        "biology": 39497,
+        "materials": 9998,
+        "environment": 6436,
+        "physics": 118
+      }
+    },
+    "descriptions": {
+      "pass": true,
+      "too_short_count": 0,
+      "median_len": 223,
+      "mean_len": 237.1,
+      "min_len": 69,
+      "max_len": 2000,
+      "pct_over_100": 99.6
+    },
+    "generic_names": {
+      "pass": false,
+      "count": 133,
+      "pct": 0.08,
+      "examples": [
+        {
+          "entity_id": "chembl_chembl18144",
+          "name": "CHEMBL18144",
+          "source": "ChEMBL"
+        },
+        {
+          "entity_id": "pubchem_1086",
+          "name": "CID_1086",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_14810",
+          "name": "CID_14810",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_14857",
+          "name": "CID_14857",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_18500",
+          "name": "CID_18500",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_20988",
+          "name": "CID_20988",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24490",
+          "name": "CID_24490",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24523",
+          "name": "CID_24523",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24525",
+          "name": "CID_24525",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24530",
+          "name": "CID_24530",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24548",
+          "name": "CID_24548",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24553",
+          "name": "CID_24553",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24613",
+          "name": "CID_24613",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24640",
+          "name": "CID_24640",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24649",
+          "name": "CID_24649",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24754",
+          "name": "CID_24754",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24755",
+          "name": "CID_24755",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24824",
+          "name": "CID_24824",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24855",
+          "name": "CID_24855",
+          "source": "PubChem"
+        },
+        {
+          "entity_id": "pubchem_24870",
+          "name": "CID_24870",
+          "source": "PubChem"
+        }
+      ]
+    },
+    "key_props": {
+      "pass": true,
+      "fill_rates": {
+        "biology": {
+          "key_prop_1": 98.7,
+          "key_prop_2": 74.7,
+          "key_prop_3": 98.3
+        },
+        "materials": {
+          "key_prop_1": 100.0,
+          "key_prop_2": 100.0,
+          "key_prop_3": 100.0
+        },
+        "chemistry": {
+          "key_prop_1": 100.0,
+          "key_prop_2": 80.8,
+          "key_prop_3": 9.0
+        },
+        "physics": {
+          "key_prop_1": 100.0,
+          "key_prop_2": 23.7,
+          "key_prop_3": 23.7
+        },
+        "environment": {
+          "key_prop_1": 74.8,
+          "key_prop_2": 100.0,
+          "key_prop_3": 74.8
+        }
+      }
+    },
+    "tags": {
+      "pass": true,
+      "missing_count": 0,
+      "avg_tag_count": 5.3
+    },
+    "sources": {
+      "pass": false,
+      "source_counts": {
+        "PubChem": 100000,
+        "UniProt": 19999,
+        "PDB": 10000,
+        "ChEMBL": 10000,
+        "Materials Project": 9998,
+        "NCBI Gene": 9498,
+        "SoilGrids/ISRIC": 4499,
+        "AgriStack/data.gov.in": 1887,
+        "NIST": 153,
+        "NASA POWER": 50
+      },
+      "missing_expected_sources": [
+        "Bhuvan/ISRO"
+      ]
+    }
+  }
+}

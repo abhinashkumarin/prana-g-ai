@@ -1,0 +1,17 @@
+{
+  "total_entries": 166047,
+  "by_domain": {
+    "chemistry": 109998,
+    "biology": 39497,
+    "materials": 9998,
+    "environment": 6436,
+    "physics": 118
+  },
+  "by_prop_type": {
+    "chemical_properties": 109998,
+    "biology_properties": 39497,
+    "material_properties": 9998,
+    "environment_properties": 6436,
+    "physics_properties": 118
+  }
+}

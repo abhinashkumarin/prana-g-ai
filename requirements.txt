@@ -1,0 +1,54 @@
+# ── PRANA-G Data Curator — requirements.txt ──────────────────────────────────
+# Install: pip install -r requirements.txt
+# Python: 3.11+
+
+# ── Core data ─────────────────────────────────────────────────────────────────
+pandas==2.2.2
+pyarrow==16.0.0
+numpy==1.26.4
+duckdb==0.10.3
+
+# ── HTTP / API clients ────────────────────────────────────────────────────────
+requests==2.31.0
+urllib3==2.2.1
+httpx==0.27.0
+
+# ── Biology sources ───────────────────────────────────────────────────────────
+biopython==1.83
+
+# ── Materials sources ─────────────────────────────────────────────────────────
+mp-api==0.41.2
+emmet-core==0.83.6
+
+# ── HTML parsing (NIST WebBook scraping) ─────────────────────────────────────
+beautifulsoup4==4.12.3
+lxml==5.2.1
+
+# ── Vector embeddings ─────────────────────────────────────────────────────────
+sentence-transformers==3.0.1
+torch==2.3.0
+transformers==4.41.2
+
+# ── Vector database ───────────────────────────────────────────────────────────
+chromadb==0.5.3
+
+# ── Cache (optional Redis) ────────────────────────────────────────────────────
+redis==5.0.4
+
+# ── API server ────────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+pydantic==2.7.1
+
+# ── Config / environment ──────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ── Scheduling ────────────────────────────────────────────────────────────────
+schedule==1.2.2
+
+# ── Linting / quality (dev only) ─────────────────────────────────────────────
+flake8==7.0.0
+mypy==1.10.0
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0        # for FastAPI TestClient
